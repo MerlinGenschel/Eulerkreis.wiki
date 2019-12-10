@@ -1,4 +1,4 @@
-Welcome to the Eulerkreis wiki!
+** Dokumentation**
 
 10.12. Isi: Ergänzung zu Dockwidget Anpassung:
 * Habe die dockwidget.ui Datei auch komplett ausgetauscht.
